@@ -1,0 +1,7 @@
+[2026-01-30] 分析项目结构：
+- 项目名称: travel-mcp-server
+- 语言类型: nodejs (TypeScript)
+- 是否为MCP服务端: 是，使用 @modelcontextprotocol/sdk
+- 通信协议: stdio
+- 入口文件: build/index.js
+- 工具列表: today, search-flights, search-hotels-by-coordinates[2026-01-30] 本地测试成功 - 工具数量: 3 (today, search-flights, search-hotels-by-coordinates)

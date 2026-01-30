@@ -1,11 +1,11 @@
 {
-  "name": "travel-mcp-server",
+  "name": "@iflow-mcp/prakashsanker_travel-mcp-server",
   "version": "1.0.3",
   "description": "A Multi Context Protocol (MCP) server for travel services using Booking.com APIs",
   "main": "build/index.js",
   "type": "module",
   "bin": {
-    "travel-mcp": "./build/index.js"
+    "iflow-mcp-prakashsanker-travel-mcp-server": "./build/index.js"
   },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
